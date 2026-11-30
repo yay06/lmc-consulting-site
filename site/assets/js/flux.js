@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-11-24T16:56+01:00",
+ "maj": "2026-11-30T17:58+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,16 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "11e7be59069c",
+   "titre": "Créer son entreprise : quelles aides et indemnisations pour sécuriser le projet ?",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19165",
+   "date": "2026-11-30",
+   "categorie": "gestion",
+   "chapo": "À l’occasion de la semaine de la création et reprise d’entreprise, France Travail fait le point sur les allocations et dispositifs d’accompagnement qui permettent de sécuriser un projet de création d’entreprise.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "6a5eceb7cfac",
    "titre": "Ne manquez pas la Journée de la Stratégie PI en décembre",
@@ -31,16 +41,6 @@ window.LMC_FLUX = {
    "chapo": "Suite aux violences urbaines et aux dégradations survenues le 17 octobre 2026, un nouveau dispositif de soutien financier est mis en place. Il vise à soutenir les petites entreprises et est mobilisable à partir du 21 novembre 2026.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
-  },
-  {
-   "id": "94a7fe856ca9",
-   "titre": "Ticket de caisse : professionnels, quelles sont vos obligations ?",
-   "url": "https://www.economie.gouv.fr/entreprises/gerer-son-entreprise-au-quotidien/gerer-un-commerce/ticket-de-caisse-professionnels-quelles-sont-vos-obligations",
-   "date": "2026-11-19",
-   "categorie": "gestion",
-   "chapo": "Le ticket client est remis lors du passage en caisse et sert de preuve d’achat aux consommateurs. Quelles informations doit-il comporter ? En tant que professionnels, quelles sont vos obligations ? On fait le point.",
-   "source": "economie.gouv.fr",
-   "source_id": "economie"
   },
   {
    "id": "9d7f00387d70",
