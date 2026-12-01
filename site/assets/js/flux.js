@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-11-30T17:58+01:00",
+ "maj": "2026-12-02T00:56+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,16 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "95ead498a7ce",
+   "titre": "Entreprises : vos principales échéances du mois",
+   "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/limpot-sur-les-benefices-ir-et/entreprises-vos-principales-echeances-du-mois",
+   "date": "2026-12-01",
+   "categorie": "fiscal",
+   "chapo": "L’année est marquée par plusieurs dates clés pour les entreprises. Paiement de la TVA et de l’impôt sur les sociétés, déclaration sociale nominative… Pour vous aider à y voir plus clair, retrouvez les principales échéances fiscales et sociales du mois.",
+   "source": "economie.gouv.fr",
+   "source_id": "economie"
+  },
   {
    "id": "11e7be59069c",
    "titre": "Créer son entreprise : quelles aides et indemnisations pour sécuriser le projet ?",
@@ -799,16 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-05-19",
    "categorie": "juridique",
    "chapo": "Dans le cadre de la conformité aux normes RSE et à l’approche de la Journée mondiale de l’environnement (5 juin), le site Nos Gestes Climat développé par l’ADEME permet de calculer gratuitement son empreinte carbone individuelle. À ce jour, plus de 3 millions…",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "7d3b74be51df",
-   "titre": "Une convention de forfait en jours doit-elle faire apparaître le nombre de jours travaillés ?",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18917",
-   "date": "2026-05-19",
-   "categorie": "social",
-   "chapo": "Dans un arrêt rendu le 9 avril 2026, la Cour de cassation précise les modalités de validité d’une convention de forfait en jours.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
