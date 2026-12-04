@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-02T00:56+01:00",
+ "maj": "2026-12-04T06:59+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,16 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "bb156d9bc120",
+   "titre": "Suppression du régime simplifié de TVA au 1er janvier 2027",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19171",
+   "date": "2026-12-03",
+   "categorie": "fiscal",
+   "chapo": "À compter du 1 er janvier 2027, le régime simplifié d’imposition (RSI) en matière de TVA est supprimé. Cette modification, initiée par la loi de finances 2025 présente plusieurs conséquences pour les entreprises concernées. Point d’étape.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "95ead498a7ce",
    "titre": "Entreprises : vos principales échéances du mois",
@@ -799,16 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-05-22",
    "categorie": "gestion",
    "chapo": "Votre entreprise est impactée par la forte hausse des prix du carburant ? Plusieurs aides sont disponibles dès à présent. Présentation.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "3661f20a2e0c",
-   "titre": "Nos Gestes Climat : quelle est votre empreinte carbone ?",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18911",
-   "date": "2026-05-19",
-   "categorie": "juridique",
-   "chapo": "Dans le cadre de la conformité aux normes RSE et à l’approche de la Journée mondiale de l’environnement (5 juin), le site Nos Gestes Climat développé par l’ADEME permet de calculer gratuitement son empreinte carbone individuelle. À ce jour, plus de 3 millions…",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
