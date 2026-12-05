@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-04T06:59+01:00",
+ "maj": "2026-12-05T15:25+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,26 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "55b6f8526ecd",
+   "titre": "Les petites entreprises victimes de dégradations peuvent bénéficier d'une aide exceptionnelle",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19152",
+   "date": "2026-12-04",
+   "categorie": "gestion",
+   "chapo": "Suite aux violences urbaines et aux dégradations survenues le 17 octobre 2026, un nouveau dispositif de soutien financier est mis en place. Il vise à soutenir les petites entreprises et est mobilisable à partir du 21 novembre 2026.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
+  {
+   "id": "269877e17db4",
+   "titre": "Augmentation du Smic : quel impact pour les entreprises ?",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19175",
+   "date": "2026-12-04",
+   "categorie": "social",
+   "chapo": "Le 1 er décembre dernier, soit un mois avant sa revalorisation annuelle automatique, le Smic a augmenté de 1,6 € . Quels sont les impacts de cette augmentation pour les entreprises ? Service Public fait le point.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "bb156d9bc120",
    "titre": "Suppression du régime simplifié de TVA au 1er janvier 2027",
@@ -49,16 +69,6 @@ window.LMC_FLUX = {
    "date": "2026-11-23",
    "categorie": "gestion",
    "chapo": "L’ Inpi organise la 5 e édition de la Journée de la Stratégie PI le 4 décembre 2026. L’événement est axé autour de 3 webinaires accompagnant les entreprises vers l’innovation.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "55b6f8526ecd",
-   "titre": "Les petites entreprises victimes de dégradations peuvent bénéficier d'une aide exceptionnelle",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19152",
-   "date": "2026-11-20",
-   "categorie": "gestion",
-   "chapo": "Suite aux violences urbaines et aux dégradations survenues le 17 octobre 2026, un nouveau dispositif de soutien financier est mis en place. Il vise à soutenir les petites entreprises et est mobilisable à partir du 21 novembre 2026.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   },
@@ -799,16 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-05-27",
    "categorie": "juridique",
    "chapo": "La loi de simplification de la vie économique du 26 mai 2026 facilite les formalités administratives pour les entreprises. Ainsi, les modalités de dépôt du règlement intérieur de l’entreprise changent. Explications.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "20e871218810",
-   "titre": "Prix du carburant : dispositifs exceptionnels de prêt et de report des cotisations",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18868",
-   "date": "2026-05-22",
-   "categorie": "gestion",
-   "chapo": "Votre entreprise est impactée par la forte hausse des prix du carburant ? Plusieurs aides sont disponibles dès à présent. Présentation.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
