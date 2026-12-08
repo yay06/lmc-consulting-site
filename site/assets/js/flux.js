@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-05T15:25+01:00",
+ "maj": "2026-12-08T17:46+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -41,16 +41,6 @@ window.LMC_FLUX = {
    "chapo": "À compter du 1 er janvier 2027, le régime simplifié d’imposition (RSI) en matière de TVA est supprimé. Cette modification, initiée par la loi de finances 2025 présente plusieurs conséquences pour les entreprises concernées. Point d’étape.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
-  },
-  {
-   "id": "95ead498a7ce",
-   "titre": "Entreprises : vos principales échéances du mois",
-   "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/limpot-sur-les-benefices-ir-et/entreprises-vos-principales-echeances-du-mois",
-   "date": "2026-12-01",
-   "categorie": "fiscal",
-   "chapo": "L’année est marquée par plusieurs dates clés pour les entreprises. Paiement de la TVA et de l’impôt sur les sociétés, déclaration sociale nominative… Pour vous aider à y voir plus clair, retrouvez les principales échéances fiscales et sociales du mois.",
-   "source": "economie.gouv.fr",
-   "source_id": "economie"
   },
   {
    "id": "11e7be59069c",
@@ -809,6 +799,16 @@ window.LMC_FLUX = {
    "date": "2026-05-27",
    "categorie": "juridique",
    "chapo": "La loi de simplification de la vie économique du 26 mai 2026 facilite les formalités administratives pour les entreprises. Ainsi, les modalités de dépôt du règlement intérieur de l’entreprise changent. Explications.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
+  {
+   "id": "20e871218810",
+   "titre": "Prix du carburant : dispositifs exceptionnels de prêt et de report des cotisations",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18868",
+   "date": "2026-05-22",
+   "categorie": "gestion",
+   "chapo": "Votre entreprise est impactée par la forte hausse des prix du carburant ? Plusieurs aides sont disponibles dès à présent. Présentation.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
