@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-08T17:46+01:00",
+ "maj": "2026-12-09T20:00+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,16 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "5a955b87941d",
+   "titre": "Critère d’ancienneté et CSE : mise en conformité au 31 décembre 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18665",
+   "date": "2026-12-08",
+   "categorie": "juridique",
+   "chapo": "Suite à un arrêt de la Cour de cassation, l’Urssaf interdit désormais de conditionner l’accès aux prestations sociales et culturelles du CSE à un critère d’ancienneté. Le délai de mise en conformité est fixé au 31 décembre 2026.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "55b6f8526ecd",
    "titre": "Les petites entreprises victimes de dégradations peuvent bénéficier d'une aide exceptionnelle",
@@ -799,16 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-05-27",
    "categorie": "juridique",
    "chapo": "La loi de simplification de la vie économique du 26 mai 2026 facilite les formalités administratives pour les entreprises. Ainsi, les modalités de dépôt du règlement intérieur de l’entreprise changent. Explications.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "20e871218810",
-   "titre": "Prix du carburant : dispositifs exceptionnels de prêt et de report des cotisations",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18868",
-   "date": "2026-05-22",
-   "categorie": "gestion",
-   "chapo": "Votre entreprise est impactée par la forte hausse des prix du carburant ? Plusieurs aides sont disponibles dès à présent. Présentation.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
