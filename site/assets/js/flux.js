@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-09T20:00+01:00",
+ "maj": "2026-12-10T21:56+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,16 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "cb0e85e6a3cd",
+   "titre": "Comment assurer la sécurité économique de son entreprise ?",
+   "url": "https://www.economie.gouv.fr/entreprises/gerer-son-entreprise-au-quotidien/assurer-sa-cybersecurite-et-la-protection-de-ses-donnees/comment-assurer-la-securite-economique-de-son",
+   "date": "2026-12-10",
+   "categorie": "gestion",
+   "chapo": "Cyberattaques, intrusions, vols de données, rachats stratégiques… Les menaces liées à la sécurité économique des entreprises se multiplient et peuvent revêtir différentes formes. Que faire pour protéger votre entreprise ? Par où commencer ? On vous guide en…",
+   "source": "economie.gouv.fr",
+   "source_id": "economie"
+  },
   {
    "id": "5a955b87941d",
    "titre": "Critère d’ancienneté et CSE : mise en conformité au 31 décembre 2026",
@@ -799,16 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-05-27",
    "categorie": "social",
    "chapo": "Afin de protéger les salariés exposés aux risques de la chaleur, l'employeur doit mettre en place de nouvelles mesures de prévention depuis 2025. Explications.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "481c4fe0d809",
-   "titre": "Les modalités de dépôt du règlement intérieur évoluent",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18892",
-   "date": "2026-05-27",
-   "categorie": "juridique",
-   "chapo": "La loi de simplification de la vie économique du 26 mai 2026 facilite les formalités administratives pour les entreprises. Ainsi, les modalités de dépôt du règlement intérieur de l’entreprise changent. Explications.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
