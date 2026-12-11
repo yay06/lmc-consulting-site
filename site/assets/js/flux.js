@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-10T21:56+01:00",
+ "maj": "2026-12-11T23:00+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,26 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "9b4a194cac30",
+   "titre": "Extension de l'aide aux entreprises sinistrées suite aux violences urbaines",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19185",
+   "date": "2026-12-11",
+   "categorie": "gestion",
+   "chapo": "Le Gouvernement a élargi le champ d’application de l'aide exceptionnelle créée par le décret du 27 octobre 2026.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
+  {
+   "id": "27ae4750b09c",
+   "titre": "Cadeaux d'entreprise : quelles sont les règles applicables ?",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A17879",
+   "date": "2026-12-10",
+   "categorie": "social",
+   "chapo": "À l'approche des fêtes de Noël, Entreprendre Service Public vous rappelle les règles applicables aux cadeaux d'entreprise dont peuvent bénéficier les salariés.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "cb0e85e6a3cd",
    "titre": "Comment assurer la sécurité économique de son entreprise ?",
@@ -789,26 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-06-01",
    "categorie": "social",
    "chapo": "La loi de simplification de la vie économique du 26 mai 2026 réduit les formalités des employeurs relatives à l’apprentissage et supprime définitivement la déclaration d’apprentissage.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "dba6de8098a2",
-   "titre": "Bail commercial : ce qui change",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18929",
-   "date": "2026-05-29",
-   "categorie": "juridique",
-   "chapo": "La loi de simplification de la vie économique du 26 mai 2026 comporte plusieurs mesures relatives au bail commercial. Description.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "e3dc1767ee9b",
-   "titre": "Chaleur : quelles obligations pour l'employeur ?",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18326",
-   "date": "2026-05-27",
-   "categorie": "social",
-   "chapo": "Afin de protéger les salariés exposés aux risques de la chaleur, l'employeur doit mettre en place de nouvelles mesures de prévention depuis 2025. Explications.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
