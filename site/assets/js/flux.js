@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-11T23:00+01:00",
+ "maj": "2026-12-16T02:15+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -153,22 +153,22 @@ window.LMC_FLUX = {
    "source_id": "service-public"
   },
   {
-   "id": "708eef63cdf4",
-   "titre": "Dégradations des 17 et 18 octobre : voici les aides mises en place pour les commerçants",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19106",
-   "date": "2026-10-26",
-   "categorie": "gestion",
-   "chapo": "Le 20 octobre 2026, le Gouvernement a annoncé la mise en place de mesures d’urgence afin de soutenir les entreprises victimes de dégradations et de violences urbaines les 17 et 18 octobre derniers.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
    "id": "c72144062b68",
    "titre": "Dégradations des 17 et 18 octobre 2026 : les mesures de soutien financier pour les commerçants",
    "url": "https://entreprendre.service-public.gouv.fr/actualites/A19108",
    "date": "2026-10-26",
    "categorie": "gestion",
    "chapo": "Pour aider les entreprises à faire face aux dégradations survenues les 17 et 18 octobre, le Gouvernement annonce la mise en place de mesures de soutien financier. Ces mesures ont pour objectif de favoriser une reprise rapide de l’activité économique.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
+  {
+   "id": "708eef63cdf4",
+   "titre": "Dégradations des 17 et 18 octobre : voici les aides mises en place pour les commerçants",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19106",
+   "date": "2026-10-26",
+   "categorie": "gestion",
+   "chapo": "Le 20 octobre 2026, le Gouvernement a annoncé la mise en place de mesures d’urgence afin de soutenir les entreprises victimes de dégradations et de violences urbaines les 17 et 18 octobre derniers.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   },
