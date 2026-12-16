@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-16T02:15+01:00",
+ "maj": "2026-12-16T17:00+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,16 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "e5830340fcf1",
+   "titre": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19190",
+   "date": "2026-12-15",
+   "categorie": "social",
+   "chapo": "Le règlement de cotisations sociales ou d’une dette par carte bancaire est limité aux montants inférieurs à 1 000 € .",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "9b4a194cac30",
    "titre": "Extension de l'aide aux entreprises sinistrées suite aux violences urbaines",
@@ -799,16 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-06-01",
    "categorie": "social",
    "chapo": "Le montant maximum de l’aide à l’embauche d’un apprenti a été modifié pour les contrats conclus à partir du 8 mars 2026. Entreprendre Service Public vous présente les aides disponibles selon la date de conclusion du contrat d’apprentissage.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "6820c0c49c1a",
-   "titre": "Simplification des formalités relatives à l’apprentissage",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18931",
-   "date": "2026-06-01",
-   "categorie": "social",
-   "chapo": "La loi de simplification de la vie économique du 26 mai 2026 réduit les formalités des employeurs relatives à l’apprentissage et supprime définitivement la déclaration d’apprentissage.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
