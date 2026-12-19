@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-16T17:00+01:00",
+ "maj": "2026-12-19T11:48+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,16 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "9a4095f05a16",
+   "titre": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192",
+   "date": "2026-12-18",
+   "categorie": "social",
+   "chapo": "De nouvelles obligations s’imposent aux entreprises pour l’établissement des bulletins de paie dès le 1 er janvier 2027. Service Public Entreprendre fait le point.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "e5830340fcf1",
    "titre": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros",
@@ -799,16 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-06-03",
    "categorie": "juridique",
    "chapo": "Afin de simplifier les normes et d’alléger les procédures administratives, la loi de simplification de la vie économique du 26 mai 2026 introduit plusieurs changements majeurs pour les entreprises. Description.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "c57cc327fdb7",
-   "titre": "Recrutement d’un apprenti : ce qui change",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A17983",
-   "date": "2026-06-01",
-   "categorie": "social",
-   "chapo": "Le montant maximum de l’aide à l’embauche d’un apprenti a été modifié pour les contrats conclus à partir du 8 mars 2026. Entreprendre Service Public vous présente les aides disponibles selon la date de conclusion du contrat d’apprentissage.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
