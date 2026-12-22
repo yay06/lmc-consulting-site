@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-19T11:48+01:00",
+ "maj": "2026-12-22T13:44+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -12,6 +12,26 @@ window.LMC_FLUX = {
   }
  ],
  "articles": [
+  {
+   "id": "290a1ccf4528",
+   "titre": "Votre code APE change au 1er janvier 2027, quelles démarches accomplir ?",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18780",
+   "date": "2026-12-22",
+   "categorie": "gestion",
+   "chapo": "À partir du 1 er janvier 2027, les entreprises inscrites au répertoire Sirene disposeront d’un nouveau code APE (Activité Principale Exercée). Elles peuvent déjà connaître le code qui leur sera attribué en se connectant au site sirene.gouv.fr.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
+  {
+   "id": "e2d81593b360",
+   "titre": "Créances commerciales incontestées : la procédure simplifiée de recouvrement entre en vigueur",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A19195",
+   "date": "2026-12-21",
+   "categorie": "juridique",
+   "chapo": "Créée par la loi du 23 avril 2026, la procédure simplifiée de recouvrement des créances commerciales incontestées est désormais applicable.",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
   {
    "id": "9a4095f05a16",
    "titre": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
@@ -304,9 +324,9 @@ window.LMC_FLUX = {
   },
   {
    "id": "f62fe62fee24",
-   "titre": "Révision des baux commerciaux et professionnels : les indices du deuxième trimestre 2026 sont parus",
+   "titre": "Révision des baux commerciaux et professionnels : les indices du 3e trimestre 2026 sont parus",
    "url": "https://entreprendre.service-public.gouv.fr/actualites/A18980",
-   "date": "2026-09-25",
+   "date": "2026-09-22",
    "categorie": "juridique",
    "chapo": "L’indice des loyers commerciaux (ILC), l'indice des loyers des activités tertiaires (ILAT) et l'indice du coût de la construction (ICC) sont utilisés pour calculer l’évolution du loyer lors de la révision triennale ou annuelle des loyers des baux commerciaux…",
    "source": "Service-Public Entreprendre",
@@ -789,26 +809,6 @@ window.LMC_FLUX = {
    "date": "2026-06-04",
    "categorie": "juridique",
    "chapo": "Depuis l’effectivité de la loi Pacte en 2023 et la création du RNE , les documents de référence que sont l’ extrait Kbis et l’attestation RNE peuvent être confondus en raison de leurs objectifs similaires. Cependant, ces deux documents détiennent des…",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "d51284366867",
-   "titre": "Versement mobilité : les taux évoluent au 1er juillet 2026",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18942",
-   "date": "2026-06-04",
-   "categorie": "gestion",
-   "chapo": "Au 1 er juillet 2026, les taux de versement mobilité évoluent. Des corrections sont également effectuées. Entreprendre Service Public vous explique ces changements.",
-   "source": "Service-Public Entreprendre",
-   "source_id": "service-public"
-  },
-  {
-   "id": "e2ca9a13946c",
-   "titre": "Loi Simplification de la vie de l’entreprise : quels changements ?",
-   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18946",
-   "date": "2026-06-03",
-   "categorie": "juridique",
-   "chapo": "Afin de simplifier les normes et d’alléger les procédures administratives, la loi de simplification de la vie économique du 26 mai 2026 introduit plusieurs changements majeurs pour les entreprises. Description.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
