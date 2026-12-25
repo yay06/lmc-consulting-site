@@ -1,6 +1,6 @@
 /* Fichier généré automatiquement par outils/flux_actualites.py : ne pas modifier à la main. */
 window.LMC_FLUX = {
- "maj": "2026-12-22T13:44+01:00",
+ "maj": "2026-12-25T13:17+01:00",
  "sources": [
   {
    "nom": "Service-Public Entreprendre",
@@ -71,16 +71,6 @@ window.LMC_FLUX = {
    "chapo": "À l'approche des fêtes de Noël, Entreprendre Service Public vous rappelle les règles applicables aux cadeaux d'entreprise dont peuvent bénéficier les salariés.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
-  },
-  {
-   "id": "cb0e85e6a3cd",
-   "titre": "Comment assurer la sécurité économique de son entreprise ?",
-   "url": "https://www.economie.gouv.fr/entreprises/gerer-son-entreprise-au-quotidien/assurer-sa-cybersecurite-et-la-protection-de-ses-donnees/comment-assurer-la-securite-economique-de-son",
-   "date": "2026-12-10",
-   "categorie": "gestion",
-   "chapo": "Cyberattaques, intrusions, vols de données, rachats stratégiques… Les menaces liées à la sécurité économique des entreprises se multiplient et peuvent revêtir différentes formes. Que faire pour protéger votre entreprise ? Par où commencer ? On vous guide en…",
-   "source": "economie.gouv.fr",
-   "source_id": "economie"
   },
   {
    "id": "5a955b87941d",
@@ -809,6 +799,16 @@ window.LMC_FLUX = {
    "date": "2026-06-04",
    "categorie": "juridique",
    "chapo": "Depuis l’effectivité de la loi Pacte en 2023 et la création du RNE , les documents de référence que sont l’ extrait Kbis et l’attestation RNE peuvent être confondus en raison de leurs objectifs similaires. Cependant, ces deux documents détiennent des…",
+   "source": "Service-Public Entreprendre",
+   "source_id": "service-public"
+  },
+  {
+   "id": "d51284366867",
+   "titre": "Versement mobilité : les taux évoluent au 1er juillet 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18942",
+   "date": "2026-06-04",
+   "categorie": "gestion",
+   "chapo": "Au 1 er juillet 2026, les taux de versement mobilité évoluent. Des corrections sont également effectuées. Entreprendre Service Public vous explique ces changements.",
    "source": "Service-Public Entreprendre",
    "source_id": "service-public"
   }
